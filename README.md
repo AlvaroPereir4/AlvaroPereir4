@@ -62,8 +62,6 @@
 
 <td align="center" valign="middle" width="38%">
   <img src="https://media1.tenor.com/m/PUdfnHnBGK4AAAAd/art-room.gif" width="100%" />
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=AlvaroPereir4&label=VIEWS&color=181717&style=flat-square" alt="AlvaroPereir4" />
 </td>
 </tr>
 </table>
